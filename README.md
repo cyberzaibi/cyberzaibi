@@ -21,11 +21,11 @@ I am a passionate Cybersecurity Professional focused on **Blue Team Operations**
 
 I enjoy building security labs, investigating incidents, creating detection rules, automating repetitive tasks with Python, and continuously learning modern cybersecurity technologies.
 
-- 🔭 Currently working on SOC & DFIR projects
-- 🌱 Learning Microsoft Sentinel, Azure Security, KQL & Threat Hunting
-- 💻 Building practical cybersecurity labs
-- 🧠 Interested in Incident Response & Malware Analysis
-- 🎯 Goal: Become a Security Operations Center (SOC) Analyst
+-  Currently working on SOC & DFIR projects
+-  Learning Microsoft Sentinel, Azure Security, KQL & Threat Hunting
+-  Building practical cybersecurity labs
+-  Interested in Incident Response & Malware Analysis
+-  Goal: Become a Security Operations Center (SOC) Analyst
 
 ---
 
